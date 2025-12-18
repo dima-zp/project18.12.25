@@ -1,0 +1,200 @@
+<div class="container">
+<div id="wrapper">
+<div id="notification"></div>
+
+ 
+
+<script type="text/javascript">
+//<![CDATA[
+
+function declination(s) {
+	var words = ['товаров добавлены', 'товар добавлен', 'товара добавлены'];
+	var index = s % 100;
+	if (index >=11 && index <= 14) { 
+		index = 0; 
+	} else { 
+		index = (index %= 10) < 5 ? (index > 2 ? 2 : index): 0; 
+	}
+	return(words[index]);
+}
+$(document).ready(function () {
+    $('#cartpopup').popup();
+});
+//]]> 
+</script><!-- Callme-->
+<div id="callme_button">
+<a class="callme cboxElement" href="./index.php?route=module/callme/open"></a>
+</div>
+<script type="text/javascript"><!--
+
+
+$('.callme').colorbox({iframe:true,width: 300,height: 360});
+//--></script>
+<!-- END Callme-->
+
+<link rel="stylesheet" href="css/responsiveslides.css">
+<script src="js/responsiveslides.js"></script>
+<script>
+    $(function () {
+      $("#slider").responsiveSlides({
+        auto: true,
+        pager: true,
+        nav: true,
+        speed: 500,
+        maxwidth: 1140,
+        namespace: "centered-btns"
+      });
+    });
+  </script>
+  
+<div class="rslides_container">
+    <ul class="rslides centered-btns centered-btns1" id="slider" style="max-width: 1140px;">
+    <li id="centered-btns1_s0" class="" style="display: none; float: none; position: absolute;">
+	<img src="images/slider-0-1200x479.jpg" alt="Баннер 0"></li>
+	<li id="centered-btns1_s1" style="float: left; position: relative; display: list-item;" class="centered-btns1_on"><img src="images/slider-3-1200x479.jpg" alt="Баннер 1"></li><li id="centered-btns1_s2" style="float: none; position: absolute; display: none;" class=""><img src="images/slider-2-1200x479.jpg" alt="Баннер 3"></li><li id="centered-btns1_s3" style="float: none; position: absolute; display: none;" class=""><img src="images/slide-9-1200x479.jpg" alt="Баннер 5"></li>    </ul><a href="#" class="centered-btns_nav centered-btns1_nav prev">Previous</a><a href="#" class="centered-btns_nav centered-btns1_nav next">Next</a><ul class="centered-btns_tabs centered-btns1_tabs"><li class=""><a href="#" class="centered-btns1_s1">1</a></li><li class="centered-btns_here"><a href="#" class="centered-btns1_s2">2</a></li><li class=""><a href="#" class="centered-btns1_s3">3</a></li><li class=""><a href="#" class="centered-btns1_s4">4</a></li></ul>
+</div>
+ 
+<div id="content">
+<div class="box">
+<div class="box-heading">Продукция</div>
+<div class="box-content">
+<div class="box-product categoryhome">
+					<div>
+		      <div class="image">
+			  <a href="https://trubu.com.ua/trubi-dlja-vodosnabzhenija/">
+			  <img src="images/cat9-360x195.jpg" title="Трубы для водоснабжения" alt="Трубы для водоснабжения"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi-dlja-vodosnabzhenija/">Трубы для водоснабжения</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/trubi-dlja-gazosnabzhenija/"><img src="images/cat8-360x195.jpg" title="Трубы для газоснабжения" alt="Трубы для газоснабжения"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi-dlja-gazosnabzhenija/">Трубы для газоснабжения</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/kanalizacionnie-trubi/"><img src="images/cat1-360x195.jpg" title="Канализационные трубы" alt="Канализационные трубы"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/kanalizacionnie-trubi/">Канализационные трубы</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/trubi-dlja-drenazha/"><img src="images/cat4-360x195.jpg" title="Трубы для дренажа" alt="Трубы для дренажа"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi-dlja-drenazha/">Трубы для дренажа</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/trubi--ppu-dlja-teplotrass-i-gorjachego-vodosnabzhenija/"><img src="images/cat7-360x195.jpg" title="Трубы ППУ для теплотрасс" alt="Трубы ППУ для теплотрасс"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi--ppu-dlja-teplotrass-i-gorjachego-vodosnabzhenija/">Трубы ППУ для теплотрасс</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/inzhenernie-sooruzhenija-dlja-vodosnabzhenija-i-vodootvedenija/"><img src="images/cat5-360x195.jpg" title="Инженерные сооружения для водоснабжения и водоотведения" alt="Инженерные сооружения для водоснабжения и водоотведения"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/inzhenernie-sooruzhenija-dlja-vodosnabzhenija-i-vodootvedenija/">Инженерные сооружения для водоснабжения и водоотведения</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/soedinitelnie-detali-truboprovodov-/"><img src="images/cat7-360x195_1.jpg" title="Соединительные детали трубопроводов " alt="Соединительные детали трубопроводов "></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/soedinitelnie-detali-truboprovodov-/">Соединительные детали трубопроводов </a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/spiralno-navivnie-vozduhovodi/"><img src="images/Spiro-360x195.jpg" title="Cпирально навивные воздуховоды" alt="Cпирально навивные воздуховоды"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/spiralno-navivnie-vozduhovodi/">Cпирально навивные воздуховоды</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/trubi-plastikovie-predizolirovannie/"><img src="images/Screenshot_2-360x195.jpg" title="Трубы пластиковые предизолированные" alt="Трубы пластиковые предизолированные"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi-plastikovie-predizolirovannie/">Трубы пластиковые предизолированные</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/trubi-dlja-tehnologicheskih-setej/"><img src="images/plastin-3-360x195.jpg" title="Трубы для технологических сетей транспортировки абразивных веществ" alt="Трубы для технологических сетей транспортировки абразивных веществ"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi-dlja-tehnologicheskih-setej/">Трубы для технологических сетей транспортировки абразивных веществ</a></div>
+		</div>
+	</div>
+</div>
+</div><div class="box welcomemodule">
+<div class="box-content"><h1 style="text-align: center;">Трубы оптом от производителя "ТК Фаворит"</h1>
+
+<p style="text-align: justify;">Добро пожаловать в интернет-магазин стальных и пластиковых труб. Компания "ФАВОРИТ"&nbsp;является производителем и поставщиком труб по всей Украине. Предлагаем широкий ассортимент трубной продукции, <em><strong>используемой в следующих сферах:</strong></em></p>
+
+<ul style="text-align: justify;">
+	<li style="list-style-type: disc; margin-left:25px;">коммунальные сферы;</li>
+	<li style="list-style-type: disc; margin-left:25px;">телекоммуникации;</li>
+	<li style="list-style-type: disc; margin-left:25px;">строительный сектор;</li>
+	<li style="list-style-type: disc; margin-left:25px;">машино- и судостроение;</li>
+	<li style="list-style-type: disc; margin-left:25px;">трубопроводный транспорт;</li>
+	<li style="list-style-type: disc; margin-left:25px;">газоснабжение и водоснабжение;</li>
+	<li style="list-style-type: disc; margin-left:25px;">канализационные и дренажные системы.</li>
+</ul>
+
+<h2 style="text-align: center;">Почему стоит заказать трубы оптом у нас?</h2>
+
+<ol style="text-align: justify;">
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Компания "<strong>ТК ФАВОРИТ"</strong>&nbsp;является прямым производителем продукции. Это позволяет гарантировать качество продукции и длительный эксплуатационный срок. Каждая труба из каталога проходит многоуровневые проверки в процессе производства, благодаря этому потребитель получает высококачественный конечный продукт. Заводы компании оснащены самым современным оборудованием, регулярно внедряются инновационные технологии для повышения не только эксплуатационных данных приобретаемых клиентом труб, а и увеличения объемов производства.</p>
+	</li>
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Тем, кто только начинает сотрудничество с производителем "ТК ФАВОРИТ" и решил стальные трубы купить оптом у нас, предоставляем сертификаты на всю производимую продукцию. Постоянные же клиенты уже успели на практике удостовериться в высоком качестве труб и обращаются только к нам.</p>
+	</li>
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Благодаря многолетнему опыту и постоянной работе наших инженеров-проектантов удалось существенно расширить каталог представленной продукции. В ассортименте стальные трубы предизолированные для теплотрасс, полиэтиленовые водопроводные и для подачи газа, двухслойные системы для организации канализационных и дренажных систем, пластиковые вспомогательные изделия. В удобном каталоге на сайте не составит труда найти нужную модификацию, каждая труба имеет подробное описание, перечень особенностей, технические параметры, указанные соответствия нормам и стандартам.</p>
+	</li>
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Так как организация <span style="font-size: 13px; text-align: justify;">"</span><strong style="font-size: 13px; text-align: justify;">ТК ФАВОРИТ"</strong> – это и производитель, и поставщик, то и цены на продукцию ниже, нежели у конкурентов. Если же Вы решите трубы оптом купить, то подготовим особенно выгодное предложение.</p>
+	</li>
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Благодаря наличию собственных складов продукции Ваши заказы отправляются по всей Украине в максимально сжатые сроки. Мы обеспечим Ваш бизнес необходимой продукцией оперативно, в каком бы населенном пункте Вы не проводили деятельность: Киев, Львов, Тернополь, Ровно, Луцк, Ивано-Франковск и др. Хорошо развитая система логистики позволяет снизить временные затраты на транспортирование продукции.</p>
+	</li>
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Гарантируем клиентоориентированный подход. Работаем с каждым клиентом отдельно, чтоб понять его требования и предложить максимально выгодные условия сотрудничества. Такую стратегию оценили наши покупатели, став постоянными клиентами. Мы поможем не только купить стальную трубу, а и подберем необходимое количество и вспомогательные аксессуары.</p>
+	</li>
+	<li style="list-style-type: decimal;">
+	<p dir="ltr">Благодаря постоянно действующим хорошим скидкам Вы имеете прекрасную возможность купить стальную трубу или любой другой тип товара недорого.</p>
+	</li>
+</ol>
+
+<p style="text-align: justify;">При возникновении вопросов Вы всегда можете обратиться по контактным телефонам, и квалифицированные менеджеры предоставят всю необходимую информацию. Сотрудничая с нами, Вы получаете качественный продукт по самым выгодным условиям.</p>
+</div>
+<div class="box-product categoryhome bottom_category">
+			<div>
+		      <div class="image"><a href="https://trubu.com.ua/vodoprovodnie-trubi/"><img src="images/pe-100-360x195.jpg" title="Водопроводные трубы" alt="Водопроводные трубы"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/vodoprovodnie-trubi/">Водопроводные трубы</a></div>
+		</div>
+				<div>
+		      <div class="image"><a href="https://trubu.com.ua/trubi-po-diametram/"><img src="images/truby-incor-360x195.jpg" title="Трубы по диаметрам" alt="Трубы по диаметрам"></a></div>
+		      <div class="name"><a href="https://trubu.com.ua/trubi-po-diametram/">Трубы по диаметрам</a></div>
+		</div>
+											</div>
+</div><style type="text/css">
+.iSearchBox li .iMarq {
+	background-color:#fbffcc;	
+}
+.iSearchBoxWrapper .iSearchBox {
+	width: 260px !important;	
+}
+
+				.iSearchBox li .iSearchModel {
+			display:none;	
+		}
+				.iSearchBox li h3 {
+			font-size:15px;	
+		}
+				.iSearchBox li h3 {
+			width:53%;	
+		}
+		.iSearchBox li h3 {
+		font-weight:bold;	
+	}
+	</style>
+
+<style type="text/css">
+.iSearchBox { padding: 0; }  </style>
+
+<script type="text/javascript">
+	var ocVersion = "1.5.6.4";
+	var moreResultsText = 'Все результаты';
+	//var SCWords = $.parseJSON('[{"incorrect":"cnema","correct":"cinema"}]');
+	//var spellCheckSystem = 'no';
+	var useAJAX = 'yes';
+	var loadImagesOnInstantSearch = 'yes';
+	var useStrictSearch = 'yes';
+	var responsiveDesign = 'yes';
+	var afterHittingEnter = 'default';
+	var searchInModel = 'yes';
+	var searchInDescription = true;
+	var productsData = [];
+	var iSearchResultsLimit = '5';
+</script></div>
+﻿</div>
+</div>

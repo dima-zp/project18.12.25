@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link href="/website/css/uicons-bold-rou" rel="stylesheet">
+
+</head>
+<style>
+  body {
+  overflow-x: hidden; /* убирает горизонтальную прокрутку */
+}
+
+ /* Общий стиль хедера */
+header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Логотип и название */
+header img {
+  height: 40px;
+  margin-right: 10px;
+}
+header .fw-bold {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Навигация */
+nav a {
+  color: #333;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 4px;
+}
+nav a:hover {
+  background-color: hsl(32, 79%, 60%);
+  color: #fff;
+}
+
+/* Кнопка переключения языка */
+.dropdown-toggle {
+  font-size: 16px;
+  padding: 6px 12px;
+}
+
+/* Выпадающее меню */
+.dropdown-menu {
+  min-width: 120px;
+  font-size: 14px;
+}
+
+/* Контактный блок */
+header .text-end {
+  line-height: 1.2;
+}
+header .text-muted {
+  font-size: 13px;
+  color: #6c757d;
+}
+
+/* Адаптация на мобильных */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav a {
+    display: block;
+    margin-bottom: 5px;
+	font-family: ari
+  }
+  
+  header .row {
+  
+    flex-direction: column;
+    text-align: center;
+  }
+  header .col-md-3,
+  header .col-md-6 {
+    margin-bottom: 10px;
+  }
+}
+
+    .btn-zapis {
+      position: absolute;
+      
+      top: 130%; left: 20%;
+      margin: 10px;
+      padding: 10px 10px;
+      background: hsl(32, 93%, 43%);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      z-index: 10; /* отправить назад */
+    }
+	
+    .btn-zapis:hover {
+      background: #e2b53a;
+    }
+
+
+  /* Стили модалки */
+    .modal {
+      display: none; /* скрыта по умолчанию */
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+    .modal-content {
+      background: #fff;
+      margin: 10% auto;
+      padding: 20px;
+      border-radius: 8px;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .close {
+      float: right;
+      font-size: 24px;
+      cursor: pointer;
+    }
+.promo-block h3 {
+  color: #333;
+}
+.phone-check {
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+}
+.social img {
+  transition: transform 0.2s ease;
+}
+.social img:hover {
+  transform: scale(1.2);
+}
+
+
+.video-thumb {
+  display: inline-block;
+  position: relative;
+}
+.video-thumb .play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  color: white;
+  text-shadow: 0 0 10px rgba(0,0,0,0.7);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+.video-thumb:hover .play-btn {
+  opacity: 1;
+  color: #0d6efd;
+}
+
+
+	.marquee {
+  width: 100%;              /* на всю ширину */
+  overflow: hidden;         /* скрываем лишний текст */
+  background: #fff;         /* фон белый(чёрный) */
+  color: #000;             /* цвет текста (чёрный) */
+  padding: 10px 0;          /* отступы сверху/снизу */
+}
+
+.marquee span {
+  display: inline-block;    /* чтобы анимация работала */
+  white-space: nowrap;      /* не переносить текст */
+  padding-left: 100%;   
+  
+  font-size: clamp(24px, 4vw, 40px);   /* размер текста */
+  color: #80134b;
+  animation: scope 30s linear infinite; /* анимация */
+ 
+}
+.marquee span:hover .marquee span {
+  animation-play-state: paused; /* ⏸ остановка при наведении */
+   color: #121624;
+}
+
+
+/* Анимация движения текста */
+@keyframes scope {
+  0%   { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+	
+  </style>
+  
+</head>
+<body>
+ <div class="marquee">
+  <span>
+    Кредит на длительный срок с плохой кредитной историей....
+  </span>
+</div>
+
+
+<header class="container-fluid bg-light py-2 border-bottom">
+  <div class="row align-items-center">
+    
+    <!-- Логотип -->
+    <div class="col-md-3 d-flex align-items-center">
+      <img src="logo.png" alt="Royal Standard Group" style="height: 40px; margin-right: 10px;">
+      <span class="fw-bold fs-5">Royal Standard Group</span>
+    </div>
+
+    <!-- Навигация -->
+    <div class="col-md-6">
+      <nav class="d-flex justify-content-between">
+        <a href="#" class="nav-link"> <p>Кредит под авто </p> </a>
+        <a href="#" class="nav-link">Кредит под недвижимость</a>
+        <a href="#" class="nav-link">Инвестиции</a>
+        <a href="#" class="nav-link">О компании</a>
+        <a href="#" class="nav-link">Контакты</a>
+      </nav>
+    </div>
+
+    <!-- Язык + Контакты -->
+    <div class="col-md-3 d-flex justify-content-end align-items-center gap-3">
+      <!-- Переключатель языка -->
+      <div class="dropdown">
+        <button class="btn btn-outline-primary dropdown-toggle" type="button" 
+                id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+           &#926;
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="langDropdown">
+          <li><a class="dropdown-item" href="?lang=ua">укр.</a></li>
+          <li><a class="dropdown-item" href="?lang=ru">рус.</a></li>
+          <li><a class="dropdown-item" href="?lang=en">English</a></li>
+          <li><a class="dropdown-item" href="?lang=de">Deutsch</a></li>
+        </ul>
+      </div>
+
+      <!-- Контакты -->
+      <div class="text-end">
+        <div class="small">
+		<a class="small" href="#">	📞 0 800 330 031</a>
+		<a class="small" href="#">	Пн – Пт: 09 – 18 </a>
+		</div>
+        <div class="small text-muted">Пн – Пт: 09 – 18</div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- 
+<div class="promo-block container-fluid bg-light p-4">
+  <div class="row align-items-center"> -->
+
+ <div class="container my-4">
+  <div class="row align-items-center">
+
+    <!-- Левая часть: картинка с Play -->
+    <div class="col-md-6 text-center">
+      <a href="https://www.youtube.com/watch?v=dc2HJsVg-RI" target="_blank" class="video-thumb position-relative d-inline-block">
+        <img src="https://img.youtube.com/vi/dc2HJsVg-RI/maxresdefault.jpg " 
+             alt="Видео превью" class="img-fluid rounded">
+        <span class="play-btn">&#9658;</span>
+      </a>
+      <p class="mt-2 fw-bold">
+        Простые шаги оформления КРЕДИТА ОНЛАЙН ПОД ЗАЛОГ АВТО
+      </p>
+    </div>
+
+    <!-- Правая часть: текст + кнопка -->
+    <div class="col-md-6">
+      <h3>Спасибо за Ваш выбор   </h3>
+      <p>Уже через мгновение с вами свяжется наш менеджер, а пока – кратко расскажем о преимуществах кредита</p>
+
+      <div class="phone-check bg-warning p-3 rounded">
+        <p class="mb-1"> <h3>
+          Мы Вам перезвоним
+        </h3></p>
+               <button class="btn-zapis" style="position:relative; top:10%; left:20%; transform:translate(-50%, -50%);"  type="button" onclick="openModal()"> Мы Вам перезвоним</button>
+
+      </div>
+
+      <div class="social mt-4">
+        <p class="mb-2">Подписаться на наши соц. сети:</p>
+        <div class="d-flex gap-3">
+          <a href="#"><img src="instagram.svg" alt="Instagram" width="24"></a>
+          <a href="#"><img src="tiktok.svg" alt="TikTok" width="24"></a>
+          <a href="#"><img src="youtube.svg" alt="YouTube" width="24"></a>
+          <a href="#"><img src="telegram.svg" alt="Telegram" width="24"></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+   <div class="row mb-3">
+      <div class="col  text-white p-3 text-center">
+      <img src="111.png" 
+             alt="фото" class="img-fluid rounded">
+
+
+      </div>
+    </div>
+		<div class="row mb-3">
+      <div class="col-md-6 bg-warning p-3 text-center">
+	    <img src="Снимок.PNG" 
+             alt="Видео превью" class="img-fluid rounded">
+	</div>
+      <div class="col-md-6 p-3 text-left-side">
+<p>
+	  Кредитная история отражает добросовестность заемщика  так считают абсолютно все банки. На самом же деле, на нашем жизненном пути постоянно встречаются форс-мажорные ситуации, которые не позволяют своевременно погасить долг или вынуждают брать 
+	  сразу несколько займов. Все это сказывается на кредитной истории, исправить которую очень сложно. 
+Получается, что банк опирается на сухую статистику и цифры в рейтинге, вместо того, чтобы провести адекватную беседу с заемщиком и только потом вынести вердикт по заявке. 
+Финансовая компания «Деньги 24» избрала альтернативный путь взаимодействия с клиентами, мы готовы выдать кредит на длительный 
+срок с плохой кредитной историей на самых выгодных условиях в Украине. 
+
+Мы кредитуем под залог недвижимости и автомобилей в Киеве, Киевской области, Львове, Одессе и Днепре уже более 10 лет, обратиться за финансовой поддержкой Вы можете в любое удобное время и гарантированно получить нужную сумму в день заявки.
+	</div>
+      <div class="col-md-12 p-3 text-left">
+	 Где можно взять кредит на долгий срок с плохой кредитной историей?
+
+Отбросив все нелегальные варианты получения займа, перейдем к 3 основным источникам кредитования в Украине.
+
+Банк  выдает кредиты на длительный срок, однако, с вероятностью почти 99,9% не одобрит Вашу заявку из-за негативной кредитной истории. Можно месяцами бороться за доверия банка и все равно получить отказ, а за это время долги накопятся еще больше.
+МФО (микрокредит)  выдает займы каждому желающему, практически без документов и даже с плохой кредитной историей, организовывает сделку быстро и без вопросов. Три ключевых минуса:
+Сумма кредита не превышает 15-20 тыс. грн;
+Срок кредитования  до 30 дней;
+Плавающая процентная ставка (те самые 0,01%)  итоговый процент 30-60% в месяц!
+НФУ «Деньги 24» - выдаем кредит с плохой историей, оформляем сделку за 2 часа, фиксируем процентную ставку на весь период погашения задолженности.
+Займ на длительный срок с плохой кредитной историей в «Деньги 24»
+
+«Деньги 24» - одна из немногих компаний в Киеве и Киевской области, предоставляющая возможность получить кредит на долгий срок с плохой кредитной историей. 
+
+Анализируя данные кредитных бюро в течение многих лет, мы пришли к выводу, что более половины украинцев, когда-либо бравших кредит в банке или МФО, имеют определенные недочеты в кредитной истории. Как показывает практика, 9 из 10 клиентов с негативным кредитным рейтингом добросовестно относятся к погашению займа, а статистика бюро  это лишь ситуативные издержки.
+
+НФУ «Деньги 24» готова выдать кредит под залог недвижимости или автомобиля на следующих условиях:
+
+Размер займа  до 30 миллионов гривен;
+Выдаем до 80% от цены залогового объекта;
+Фиксированная ставка  от 1,5%;
+Срок кредитования  до 10 лет;
+Выдаем деньги за 2 часа;
+Не требуем справку о доходах;
+Кредитная история не имеет значения.
+Оформить кредит под залог недвижимости на длительный срок в «Деньги 24»
+
+Чтобы оформить кредит на длительный срок с плохой кредитной историей в Киеве, Киевской области или других городах Украины, Вам достаточно оставить заявку на нашем сайте, после чего менеджер «Деньги 24» свяжется с Вами в течение нескольких минут. Также Вы можете связаться с нами самостоятельно в телефонном режиме или в смс.
+
+Предоставить документы для оформления кредита можно как онлайн (фото/скан копии), так и в физическом виде (по почте или при личной встрече в нашем офисе). Рассмотрение заявки длится до 15 минут, после чего всю дальнейшую работу выполняет команда «Деньги 24».
+
+Специалисты Деньги 24:
+
+Бесплатно оценивают залоговый объект;
+Готовят все необходимые документы;
+Проводят инкассацию наличных средств в удобном для заемщика банке;
+Осуществляют трансфер клиента в банк и выдают всю сумму кредита.
+Срочно нужен займ на длительный срок с плохой кредитной историей? Мы с радостью поможем Вам решить все материальные проблемы за максимально короткий срок. Компания «Деньги 24» работает честно, открыто и заинтересована во взаимовыгодном сотрудничестве с каждым клиентом. Оставляйте заявку на сайте и получите необходимую сумму денег уже сегодня.
+
+Часто задаваемые вопросы
+
+Выдают ли банки займы на длительный срок с плохой кредитной историей?
+Взять кредит на долгий срок с плохой кредитной историей в банке практически невозможно. Кредитная история  один из ключевых показателей платежеспособности клиента для банковских учреждений, в 9 из 10 случаев банк отказывает заемщикам с низким кредитным рейтингом.
+
+Какой кредитный рейтинг нужен чтобы оформить займ в «Деньги 24»?
+Кредитный рейтинг и кредитная история не играют роли при оформлении займа в «Деньги 24». У нас Вы можете взять кредит под залог недвижимости на длительный срок даже с отрицательной кредитной историей или находясь в черном списке банка. 
+
+Какую максимальную сумму можно получить в кредит с плохой историей?
+Сумма займа зависит от рыночной цены залога (недвижимость или автомобиль). Мы выдаем до 80% от стоимости Вашей недвижимости или транспортного средства на срок до 10 лет. Максимальная сумма  30 млн. грн.
+
+Какие документы нужны, чтобы взять кредит на долгий срок с плохой кредитной историей?
+Чтобы взять деньги в долг с плохой историей нужны только паспорт, ИНН и документы на недвижимость.
+
+Где можно получить личную консультацию специалиста «Деньги 24»?
+Личные консультации клиентов проводят финансовые эксперты «Деньги 24» в главном офисе в Киеве. Онлайн консультацию можно получить 24/7 на сайте или по телефону.
+			 </div>
+    </div>
+
+ <div class="row mt-3">
+    <div class="col-12 col-md-6 bg-danger text-white text-center p-3">
+	<p><a href="index.html">Кредитная история отражает 
+	добросовестность заемщика – так считают абсолютно все банки...</a></p>
+	 <img src="Снимок.PNG" 
+             alt="Видео превью" class="img-fluid rounded">
+	</div>
+    <div class="col-12 col-md-6 bg-warning text-center p-3"> 
+	<p><a href="index.html">Кредитная история отражает 
+	добросовестность заемщика – так считают абсолютно все банки...</a></p>
+	 <img src="Снимок1.PNG" 
+             alt="Видео превью" class="img-fluid rounded">
+	</div>
+    <div class="col-12 col-md-6 bg-info text-white p-3">3</div>
+    <div class="col-12 col-md-6 bg-dark text-white p-3">4</div>
+  </div>
+
+
+
+
+ <!-- Футер -->
+  <footer class="container-fluid bg-danger-subtle text-white p-3">
+    <div class="row">
+      <div class="col text-center">
+      </div>
+    </div>
+  </footer>
+
+  <!-- Одна модалка -->
+  <div id="callbackForm" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <h2>Обратная связь</h2>
+      <form action="https://formspree.io/f/mzzyzbwl" method="POST">
+        <input type="text" name="name" autocomplete="Ваше имя" required><br><br>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+        <br><br>
+        <button type="submit">отправить </button>
+      </form>
+    </div>
+  </div>
+
+
+
+
+
+  <script>
+    function openModal() {
+      document.getElementById("callbackForm").style.display = "block";
+    }
+    function closeModal() {
+      document.getElementById("callbackForm").style.display = "none";
+    }
+    // закрытие при клике вне окна
+    window.onclick = function(event) {
+      const modal = document.getElementById("callbackForm");
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
